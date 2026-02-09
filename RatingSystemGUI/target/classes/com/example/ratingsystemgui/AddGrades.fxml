@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+
+<AnchorPane fx:id="Anchor" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ratingsystemgui.AddGradesController">
+   <children>
+      <TextField fx:id="StudentName" layoutX="101.0" layoutY="47.0" />
+      <TextField fx:id="StudentSurname" layoutX="349.0" layoutY="47.0" />
+      <Label layoutX="102.0" layoutY="14.0" text="Student Name" />
+      <Label layoutX="349.0" layoutY="14.0" text="Student Surname" />
+      <HBox layoutX="59.0" layoutY="176.0" prefHeight="87.0" prefWidth="483.0">
+         <children>
+            <ChoiceBox fx:id="Grade1" prefWidth="150.0" />
+            <ChoiceBox fx:id="Grade2" prefWidth="150.0" />
+            <ChoiceBox fx:id="Grade3" prefHeight="26.0" prefWidth="150.0" />
+            <ChoiceBox fx:id="Grade4" prefHeight="26.0" prefWidth="150.0" />
+            <ChoiceBox fx:id="Grade5" prefHeight="26.0" prefWidth="150.0" />
+         </children>
+      </HBox>
+      <Button fx:id="SubmitButton" layoutX="476.0" layoutY="277.0" mnemonicParsing="false" onAction="#submit" text="Submit" />
+      <Button fx:id="BackButton" layoutX="487.0" layoutY="318.0" mnemonicParsing="false" onAction="#GoBack" text="Back" />
+      <Label layoutX="81.0" layoutY="152.0" text="Activeness" />
+      <Label layoutX="170.0" layoutY="152.0" prefHeight="17.0" prefWidth="71.0" text="Attentivness" />
+      <Label layoutX="271.0" layoutY="154.0" prefHeight="17.0" prefWidth="71.0" text="Academics" />
+      <Label layoutX="354.0" layoutY="154.0" prefHeight="17.0" prefWidth="86.0" text="Responsivness" />
+      <Label layoutX="467.0" layoutY="154.0" prefHeight="17.0" prefWidth="56.0" text="Behavior" />
+      <Label fx:id="TeacherFullName" layoutX="111.0" layoutY="273.0" opacity="0.0" prefHeight="17.0" prefWidth="110.0" />
+      <Label fx:id="ErrorField" layoutX="369.0" layoutY="81.0" prefHeight="17.0" prefWidth="143.0" textAlignment="RIGHT" textFill="RED" />
+      <Label fx:id="ErrorField2" layoutX="59.0" layoutY="269.0" prefHeight="17.0" prefWidth="188.0" textFill="RED" />
+      <Label layoutX="102.0" layoutY="89.0" prefHeight="17.0" prefWidth="45.0" text="Subject" />
+      <TextField fx:id="SubjectField" layoutX="101.0" layoutY="114.0" />
+      <Label fx:id="ErrorField3" layoutX="303.0" layoutY="119.0" prefHeight="17.0" prefWidth="206.0" textFill="RED" />
+   </children>
+</AnchorPane>

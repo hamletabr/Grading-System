@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ratingsystemgui.VeryStartController">
+   <children>
+      <Button fx:id="L" layoutX="52.0" layoutY="132.0" mnemonicParsing="false" onAction="#Log" prefHeight="115.0" prefWidth="208.0" style="-fx-background-color: #D2F0CF #D2F0CF; -fx-border-color: #A2C29F #A2C29F; -fx-border-width: 2;" text="Log in" />
+      <Button fx:id="S" layoutX="337.0" layoutY="132.0" mnemonicParsing="false" onAction="#Signup" prefHeight="115.0" prefWidth="208.0" style="-fx-background-color: #D2F0CF #D2F0CF; -fx-border-color: #A2C29F #A2C29F; -fx-border-width: 2;" text="Sign up" />
+   </children>
+</AnchorPane>

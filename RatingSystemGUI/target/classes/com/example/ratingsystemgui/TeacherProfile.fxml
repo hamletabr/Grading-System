@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ratingsystemgui.TeacherProfileController">
+   <children>
+      <Button fx:id="GradeButton" layoutX="42.0" layoutY="38.0" mnemonicParsing="false" onAction="#GoGrading" prefHeight="26.0" prefWidth="93.0" text="Grade" />
+      <TableView fx:id="TeacherGradeHistory" layoutX="35.0" layoutY="74.0" prefHeight="313.0" prefWidth="528.0">
+        <columns>
+          <TableColumn fx:id="IDcol" prefWidth="22" text="ID" />
+          <TableColumn fx:id="StudentNamecolumn" prefWidth="89" text="Student Name" />
+            <TableColumn fx:id="Subjectcolumn" prefWidth="59" text="Subject" />
+            <TableColumn fx:id="Classcolumn" minWidth="8.0" prefWidth="56" text="class" />
+            <TableColumn minWidth="0.0" prefWidth="0.0" />
+            <TableColumn fx:id="Grade1column" prefWidth="60.0" text="ACTNS" />
+            <TableColumn fx:id="Grade2column" prefWidth="60.0" text="ATTNV" />
+            <TableColumn fx:id="Grade3column" prefWidth="60.0" text="ACD" />
+            <TableColumn fx:id="Grade4column" prefWidth="60.0" text="RSPNS" />
+            <TableColumn fx:id="Grade5column" prefWidth="60.0" text="BHVR" />
+        </columns>
+      </TableView>
+      <Button fx:id="LogoutButton" layoutX="495.0" layoutY="38.0" mnemonicParsing="false" onAction="#Logout" text="Log out" />
+      <Label fx:id="TeacherFullName" layoutX="35.0" layoutY="9.0" prefHeight="26.0" prefWidth="143.0" />
+   </children>
+</AnchorPane>
